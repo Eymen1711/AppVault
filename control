@@ -1,0 +1,9 @@
+Package: com.appvault.tweak
+Name: AppVault
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: AppVault development scaffold for iPadOS.
+Maintainer: AppVault
+Author: AppVault
+Section: Tweaks
+Depends: mobilesubstrate
